@@ -61,7 +61,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=music
 ## Questions
 
 **Where does the free-lesson booking form send its messages?**  
-Nowhere yet. The script checks the required name and email, shows a thank-you line and clears the fields without sending anything. Connect Formspree or Netlify Forms with the steps in AGENTS.md, and edit the line, which promises a reply within a day.
+Nowhere yet. The script checks the required name and email, shows a thank-you line and clears the fields without sending anything. Connect Formspree or Netlify Forms with the steps in AGENTS.md, and edit the line, which promises a reply within a day. A React project can begin with the repository's nextjs folder, a [free React Next.js template](https://8b.com/templates/free-react/) with the same page, free under MIT.
 
 **What should a music school website show first?**  
 The instrument, the age it starts at and a way to book a trial. This template opens with a dark lesson panel with three steps, a Book a free lesson button and a Choose an instrument link that jumps to five program cards with ages and lesson lengths. Keep those two actions first when you swap the copy.
@@ -77,6 +77,15 @@ Among music teacher website templates it suits a school selling weekly lessons o
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, form, email, phone) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/music-school-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
